@@ -1,0 +1,6 @@
+framework module MyFirstSDK {
+  umbrella header "MyFirstSDK.h"
+  export *
+
+  module * { export * }
+}
